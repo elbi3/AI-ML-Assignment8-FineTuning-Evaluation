@@ -88,11 +88,12 @@ Surprise and fear are closely related emotions — both involve sudden events an
 - ☐ Can load test dataset	
 - ☐ Can generate predictions from model	
 
-Component	                        Value
-Base model used:	                distilroberta-base
-Dataset:	                        dair-ai/emotion
-Labels:         	                6 emotions
-LoRA used:	✔ yes                   get_peft_model()
-Saved model path:	                "lora-distilroberta-dairai-emotion"
-Trainer saved only adapter weights:	✔ (normal for LoRA)
-What you must load for evaluation:	base model → attach LoRA adapter
+|Component	                          | Value                                    | 
+|-------------------------------------|------------------------------------------|
+| Base model used:	                  | distilroberta-base                       |
+| Dataset:	                          |  dair-ai/emotion                         |
+| Labels:         	                  | 6 emotions                               |
+| LoRA used:	✔ yes                   |  get_peft_model()                       |
+| Saved model path:	                  | "lora-distilroberta-dairai-emotion"      |
+| Trainer saved only adapter weights:	|✔ (normal for LoRA)                      |
+| What you must load for evaluation:	|base model → attach LoRA adapter          |
