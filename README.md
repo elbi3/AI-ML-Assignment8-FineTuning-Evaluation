@@ -82,11 +82,11 @@ Surprise and fear are closely related emotions — both involve sudden events an
 
 ## Checklist Notes about what's needed from Fine-tuning LLM project:
 
-☐ Model folder contains adapter_model + tokenizer files	
-☐ Can load tokenizer & base model without errors	
-☐ Can load LoRA weights (PeftModel.from_pretrained)	
-☐ Can load test dataset	
-☐ Can generate predictions from model	
+- ☐ Model folder contains adapter_model + tokenizer files	
+- ☐ Can load tokenizer & base model without errors	
+- ☐ Can load LoRA weights (PeftModel.from_pretrained)	
+- ☐ Can load test dataset	
+- ☐ Can generate predictions from model	
 
 Component	                        Value
 Base model used:	                distilroberta-base
