@@ -1,3 +1,7 @@
 .ipynb_checkpoints/
 anaconda_projects/
 conda-meta/
+peft-emotion
+/peft-emotion/**
+./peft-emotion/checkpoint-2000
+peft\-emotion
